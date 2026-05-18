@@ -1,0 +1,162 @@
+export type Language = 'vi' | 'en';
+
+export const translations = {
+  vi: {
+    app_title: "Aetherion",
+    app_subtitle: "Người bạn đồng hành của các Đại đế Khởi nghiệp",
+    home_title: "Xây dựng Đế chế của bạn",
+    home_desc: "Hỡi Founder, hãy để Bộ Tham Mưu thiết lập lộ trình chinh phục thị trường cho bạn.",
+    start_journey: "Bắt đầu hành trình",
+    switch_project: "Chuyển dự án",
+    connecting_advisor: "Đang kết nối với Bộ Tham Mưu...",
+    advisor_thinking: "Các cố vấn đang thiết lập lộ trình nhiệm vụ tối ưu cho lãnh thổ của bạn.",
+    
+    dashboard_tab: "🏛️ Bảng điều khiển",
+    diary_tab: "📜 Nhật ký Đế chế",
+    
+    rank_label: "Danh hiệu Hiện tại",
+    xp_label: "Uy tín (XP)",
+    treasury_label: "Ngân khố Đế chế",
+    initial_capital: "Vốn ban đầu",
+    runway_label: "Runway dự kiến",
+    months: "Tháng",
+    
+    roadmap_title: "Lộ trình Chinh phục",
+    tasks_done: "nhiệm vụ hoàn thành",
+    task_easy: "Làm ngay",
+    task_medium: "Thử thách",
+    task_hard: "Dài hạn",
+    add_task: "Thêm nhiệm vụ...",
+    cost_label: "Chi phí",
+    
+    revenue_title: "Động lực doanh thu",
+    add_sale: "+1 Bán",
+    product_name: "Tên sản phẩm/gói...",
+    product_price: "Giá bán",
+    create_btn: "Tạo",
+    
+    advisor_title: "Quân sư Đại đế",
+    advisor_verdict: "Nhận định từ Quân sư",
+    advisor_strategy: "Kế sách then chốt",
+    marcus_quote: "Lời răn của Marcus Aurelius:",
+    marcus_content: "\"Trở ngại cho hành động sẽ thúc đẩy hành động. Những gì cản đường sẽ trở thành con đường.\"",
+    resummon_advisor: "Triệu hồi lại Bộ Tham Mưu",
+    summoning: "Đang soạn thảo...",
+    manage_territory: "Quản lý lãnh thổ khác",
+    
+    council_title: "🏛️ Họp hội đồng",
+    live_badge: "Trực tiếp",
+    discussion_topic: "Vấn đề cần thảo luận",
+    founder_opinion: "Ý kiến của Đại đế",
+    opinion_placeholder: "Ví dụ: Tôi không đồng ý về rủi ro phần cứng...",
+    send_will: "Truyền đạt ý chí",
+    advisor_pondering: "Quân sư đang suy ngẫm...",
+    
+    chronicles_title: "📜 Biên niên sử",
+    no_chronicles: "Chưa có đàm luận nào được ghi lại.",
+    role_user: "ĐẠI ĐẾ",
+    role_assistant: "QUÂN SƯ",
+    
+    diary_title: "📜 Nhật ký Đế chế",
+    diary_subtitle: "Cơ sở dữ liệu hành trình Startup",
+    no_diary: "Chưa có ghi chép nào trong Nhật ký.",
+    diary_hint: "Hãy đàm luận với Quân sư trong buổi Họp hội đồng để tạo các bản ghi mới.",
+    diary_type_report: "Báo cáo nhiệm vụ",
+    diary_type_brainstorm: "Động não/Brainstorm",
+    diary_type_decision: "Quyết sách",
+    diary_type_milestone: "Cột mốc",
+    
+    task_complete_confirm: "Đại đế đã hoàn thành nhiệm vụ: \"{0}\". Ngài có muốn triệu tập Quân sư để báo cáo kết quả và ghi vào Nhật ký không?",
+    task_report_prefix: "Tôi đã hoàn thành nhiệm vụ: \"{0}\". Kết quả cụ thể là: ",
+
+    verdict_viable: "Khả thi",
+    verdict_challenging: "Thách thức",
+    verdict_unviable: "Rủi ro cao",
+
+    topic_overall: "Tổng thể",
+    topic_verdict: "Nhận định từ quân sư",
+    topic_strategy: "Kế sách then chốt",
+    topic_tasks: "Nhiệm vụ làm ngay",
+    topic_challenges: "Thử thách & Dài hạn",
+    topic_finance: "Tài chính & Doanh thu"
+  },
+  en: {
+    app_title: "Aetherion",
+    app_subtitle: "The companion for Startup Emperors",
+    home_title: "Build Your Empire",
+    home_desc: "Founder, let the Supreme Staff establish your market conquest roadmap.",
+    start_journey: "Start the Journey",
+    switch_project: "Switch Project",
+    connecting_advisor: "Connecting to Supreme Staff...",
+    advisor_thinking: "Advisors are establishing the optimal mission roadmap for your territory.",
+    
+    dashboard_tab: "🏛️ Dashboard",
+    diary_tab: "📜 Empire Diary",
+    
+    rank_label: "Current Rank",
+    xp_label: "Prestige (XP)",
+    treasury_label: "Empire Treasury",
+    initial_capital: "Initial Capital",
+    runway_label: "Expected Runway",
+    months: "Months",
+    
+    roadmap_title: "Conquest Roadmap",
+    tasks_done: "tasks completed",
+    task_easy: "Immediate",
+    task_medium: "Challenge",
+    task_hard: "Long-term",
+    add_task: "Add mission...",
+    cost_label: "Cost",
+    
+    revenue_title: "Revenue Drivers",
+    add_sale: "+1 Sale",
+    product_name: "Product/Package name...",
+    product_price: "Selling Price",
+    create_btn: "Create",
+    
+    advisor_title: "Imperial Advisor",
+    advisor_verdict: "Advisor's Verdict",
+    advisor_strategy: "Key Strategies",
+    marcus_quote: "Marcus Aurelius' Maxim:",
+    marcus_content: "\"The impediment to action advances action. What stands in the way becomes the way.\"",
+    resummon_advisor: "Re-summon Supreme Staff",
+    summoning: "Drafting...",
+    manage_territory: "Manage Other Territories",
+    
+    council_title: "🏛️ Council Meeting",
+    live_badge: "Live",
+    discussion_topic: "Discussion Topic",
+    founder_opinion: "Founder's Opinion",
+    opinion_placeholder: "e.g., I disagree with the hardware risk assessment...",
+    send_will: "Transmit Will",
+    advisor_pondering: "Advisor is pondering...",
+    
+    chronicles_title: "📜 Chronicles",
+    no_chronicles: "No discussions recorded yet.",
+    role_user: "FOUNDER",
+    role_assistant: "ADVISOR",
+    
+    diary_title: "📜 Empire Diary",
+    diary_subtitle: "Startup Journey Database",
+    no_diary: "No records in the Diary yet.",
+    diary_hint: "Discuss with the Advisor in Council Meetings to create new records.",
+    diary_type_report: "Mission Report",
+    diary_type_brainstorm: "Brainstorm",
+    diary_type_decision: "Strategic Decision",
+    diary_type_milestone: "Milestone",
+    
+    task_complete_confirm: "Founder, you have completed the mission: \"{0}\". Would you like to summon the Advisor to report results and record it in the Diary?",
+    task_report_prefix: "I have completed the mission: \"{0}\". The specific result is: ",
+
+    verdict_viable: "Viable",
+    verdict_challenging: "Challenging",
+    verdict_unviable: "High Risk",
+
+    topic_overall: "Overall",
+    topic_verdict: "Advisor's Verdict",
+    topic_strategy: "Key Strategy",
+    topic_tasks: "Immediate Tasks",
+    topic_challenges: "Challenges & Long-term",
+    topic_finance: "Finance & Revenue"
+  }
+};
